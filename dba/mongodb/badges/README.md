@@ -1,4 +1,3 @@
-
 # 🍃 MongoDB University Skill Badges
 
 Professional skill badges earned through MongoDB University, verified and issued via Credly platform.
@@ -18,10 +17,10 @@ These badges validate hands-on expertise in MongoDB database operations, specifi
 ## 🏆 Badges Earned
 
 <div align="left">
-  <img src="./mongodb-badges/monitoring-mongodb.png" alt="Monitoring MongoDB" width="150"/>
-  <img src="./mongodb-badges/optimizing-mongodb-performance.png" alt="Optimizing Performance" width="150"/>
-  <img src="./mongodb-badges/mongodb-overview.png" alt="MongoDB Overview" width="150"/>
-  <img src="./mongodb-badges/query-optimization.png" alt="Query Optimization" width="150"/>
+  <img src="./monitoring-mongodb.png" alt="Monitoring MongoDB" width="150"/>
+  <img src="./optimizing-mongodb-performance.png" alt="Optimizing Performance" width="150"/>
+  <img src="./mongodb-overview.png" alt="MongoDB Overview" width="150"/>
+  <img src="./query-optimization.png" alt="Query Optimization" width="150"/>
 </div>
 
 ---
@@ -151,8 +150,8 @@ These badges demonstrate comprehensive MongoDB operational expertise combining p
 
 ## 🔍 About These Badges
 
-MongoDB University badges are earned through hands-on labs and skill assessments. All badges are publicly verifiable via Credly, recognized by employers worldwide, and complement the [MongoDB training program](../../training-programs/#mongodb) completed through Alura (57 hours).
+MongoDB University badges are earned through hands-on labs and skill assessments. All badges are publicly verifiable via Credly, recognized by employers worldwide, and complement the [MongoDB training program](../) completed through Alura (57 hours).
 
 ---
 
-[← Back to badges overview](../) | [← Back to main](../../)
+[← Back to MongoDB](../) | [← Back to DBA](../../)
